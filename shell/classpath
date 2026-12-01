@@ -1,0 +1,26 @@
+#!/bin/bash
+# Window defines this, use ${USERNAME:....} something instead
+if uname | grep -q "Linux"; then
+  echo "Running on Linux"
+  export HOMESFOLDER=/home
+  export USERNAME=yottzumm
+  export NODE=node
+  export DOWNLOADS=${HOMESFOLDER}/$USERNAME/Downloads
+  export X3DPASCAIL=${HOMESFOLDER}/$USERNAME/x3dpascail
+  export CLASSPATH="${X3DPASCAIL}/saxon-HE-13.1.jar:${X3DPASCAIL}/xmlresolver-6.1.1.jar:${X3DPASCAIL}/X3DJSAIL.4.0.full.jar:.:../../..:../java"
+else
+  echo "Running on Windows"
+  export HOMESFOLDER=C:/Users
+  export USERNAME=jcarl
+  export NODE=node.exe
+  export DOWNLOADS=${HOMESFOLDER}/$USERNAME/Downloads
+  export X3DPASCAIL=${HOMESFOLDER}/$USERNAME/x3dpascail
+  export CLASSPATH="${X3DPASCAIL}/X3DJSAIL.4.0.full.jar;${X3DPASCAIL}/saxon-HE-13.1.jar;.;../../..;../java"
+fi
+
+export PATH="${HOME}/bin:${JAVA_HOME-/usr/lib/jvm/default-runtime}/bin:${JAVA_HOME-/usr/lib/jvm/default-runtime}/jre/bin/server:${PATH}"
+
+export JSONEXT=x3dj
+export PROCESSORS=1
+export NODEDIR=${X3DPASCAIL}/src/main/node
+export NODE_OPTIONS="--max-old-space-size=8192"

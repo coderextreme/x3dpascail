@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project name="pascalsai_group19"
+  caption="pascalsai group 19"
+  version="1.0"
+  qualified_name="net.coderextreme.pascalsai.group19"
+  standalone_source="pascalsai_group19_standalone.dpr"
+  game_units="GameInitialize"
+>
+  <compiler_options>
+    <search_paths>
+      <path value="../units" />
+      <path value="../../pascalsai/code" />
+    </search_paths>
+  </compiler_options>
+</project>
