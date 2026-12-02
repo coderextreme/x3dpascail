@@ -7,7 +7,7 @@ interface
 uses X3DNodes, SceneGroupTypes;
 
 const
-  SceneGroup19Count = 14;
+  SceneGroup19Count = 13;
 
 { Creates every root node of this group. The caller owns the nodes
   (e.g. hand each to TCastleScene.Load(Node, true)) and frees the list. }
@@ -23,7 +23,7 @@ uses Tongue,
   Tufani5Final,
   Tufani8Final,
   TufaniAnimated,
-  variationalflowers2,
+  { variationalflowers2, }
   variationalflowers,
   ViewFrustumExample,
   ViewFrustumPrototype,
@@ -34,21 +34,21 @@ uses Tongue,
 
 function SceneGroup19Entries: TSceneEntryArray;
 begin
-  SetLength(Result, 14);
+  SetLength(Result, 13);
   Result[0] := MakeSceneEntry('Tongue', @CreateTongue);
   Result[1] := MakeSceneEntry('TransformKids', @CreateTransformKids);
   Result[2] := MakeSceneEntry('Trebuchet', @CreateTrebuchet, @RegisterTrebuchetScripts, @DetachTrebuchetScripts);
   Result[3] := MakeSceneEntry('Tufani5Final', @CreateTufani5Final);
   Result[4] := MakeSceneEntry('Tufani8Final', @CreateTufani8Final);
   Result[5] := MakeSceneEntry('TufaniAnimated', @CreateTufaniAnimated);
-  Result[6] := MakeSceneEntry('variationalflowers2', @Createvariationalflowers2, @Registervariationalflowers2Scripts, @Detachvariationalflowers2Scripts);
-  Result[7] := MakeSceneEntry('variationalflowers', @Createvariationalflowers, @RegistervariationalflowersScripts, @DetachvariationalflowersScripts);
-  Result[8] := MakeSceneEntry('ViewFrustumExample', @CreateViewFrustumExample);
-  Result[9] := MakeSceneEntry('ViewFrustumPrototype', @CreateViewFrustumPrototype);
-  Result[10] := MakeSceneEntry('x3dconnectorProto', @Createx3dconnectorProto, @Registerx3dconnectorProtoScripts, @Detachx3dconnectorProtoScripts);
-  Result[11] := MakeSceneEntry('x3dconnector', @Createx3dconnector, @Registerx3dconnectorScripts, @Detachx3dconnectorScripts);
-  Result[12] := MakeSceneEntry('x3domflowers', @Createx3domflowers);
-  Result[13] := MakeSceneEntry('YehudiMenuJin', @CreateYehudiMenuJin, @RegisterYehudiMenuJinScripts, @DetachYehudiMenuJinScripts);
+  // Result[6] := MakeSceneEntry('variationalflowers2', @Createvariationalflowers2, @Registervariationalflowers2Scripts, @Detachvariationalflowers2Scripts);
+  Result[6] := MakeSceneEntry('variationalflowers', @Createvariationalflowers, @RegistervariationalflowersScripts, @DetachvariationalflowersScripts);
+  Result[7] := MakeSceneEntry('ViewFrustumExample', @CreateViewFrustumExample);
+  Result[8] := MakeSceneEntry('ViewFrustumPrototype', @CreateViewFrustumPrototype);
+  Result[9] := MakeSceneEntry('x3dconnectorProto', @Createx3dconnectorProto, @Registerx3dconnectorProtoScripts, @Detachx3dconnectorProtoScripts);
+  Result[10] := MakeSceneEntry('x3dconnector', @Createx3dconnector, @Registerx3dconnectorScripts, @Detachx3dconnectorScripts);
+  Result[11] := MakeSceneEntry('x3domflowers', @Createx3domflowers);
+  Result[12] := MakeSceneEntry('YehudiMenuJin', @CreateYehudiMenuJin, @RegisterYehudiMenuJinScripts, @DetachYehudiMenuJinScripts);
 end;
 
 function CreateSceneGroup19: TX3DRootNodeList;

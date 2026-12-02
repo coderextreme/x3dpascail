@@ -7,7 +7,7 @@ interface
 uses X3DNodes, SceneGroupTypes;
 
 const
-  SceneGroup02Count = 15;
+  SceneGroup02Count = 14;
 
 { Creates every root node of this group. The caller owns the nodes
   (e.g. hand each to TCastleScene.Load(Node, true)) and frees the list. }
@@ -26,7 +26,6 @@ uses asmallbox,
   ballx3dom,
   ballx_ite,
   blenderSkeleton,
-  { bobblespheres, }
   BoxEm2,
   BoxEm,
   browser,
@@ -35,7 +34,7 @@ uses asmallbox,
 
 function SceneGroup02Entries: TSceneEntryArray;
 begin
-  SetLength(Result, 15);
+  SetLength(Result, 14);
   Result[0] := MakeSceneEntry('asmallbox', @Createasmallbox);
   Result[1] := MakeSceneEntry('asphere', @Createasphere);
   Result[2] := MakeSceneEntry('asteroids', @Createasteroids);
@@ -45,7 +44,6 @@ begin
   Result[6] := MakeSceneEntry('ballx3dom', @Createballx3dom);
   Result[7] := MakeSceneEntry('ballx_ite', @Createballx_ite);
   Result[8] := MakeSceneEntry('blenderSkeleton', @CreateblenderSkeleton);
-  // Result[9] := MakeSceneEntry('bobblespheres', @Createbobblespheres, @RegisterbobblespheresScripts, @DetachbobblespheresScripts);
   Result[9] := MakeSceneEntry('BoxEm2', @CreateBoxEm2);
   Result[10] := MakeSceneEntry('BoxEm', @CreateBoxEm);
   Result[11] := MakeSceneEntry('browser', @Createbrowser, @RegisterbrowserScripts, @DetachbrowserScripts);

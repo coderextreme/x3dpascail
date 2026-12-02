@@ -90,11 +90,16 @@ begin
   FCurrentDetach := FEntries[FCurrentIndex].DetachScripts;
   FCurrentScene.ProcessEvents := True;
 
-  { Fallback view if a scene has no Viewpoint and an empty bounding box. }
-  FViewport.Camera.SetWorldView(
-    Vector3(0, 5, 9), Vector3(0, -0.45, -1), Vector3(0, 1, 0));
-  if FCurrentScene.BoundingBox.IsEmptyOrZero then
-    FViewport.AssignDefaultCamera;
+  { Use the scene's bound Viewpoint/OrthoViewpoint if present, otherwise fallback view. }
+  if FCurrentScene.ViewpointStack.Top <> nil then
+    FViewport.AssignDefaultCamera
+  else
+  begin
+    FViewport.Camera.SetWorldView(
+      Vector3(0, 5, 9), Vector3(0, -0.45, -1), Vector3(0, 1, 0));
+    if FCurrentScene.BoundingBox.IsEmptyOrZero then
+      FViewport.AssignDefaultCamera;
+  end;
 
   WritelnLog('Slideshow', Format('[%d/%d] %s | BBox: %s', [
     FCurrentIndex + 1, Count, FEntries[FCurrentIndex].Name,

@@ -7,7 +7,7 @@ interface
 uses X3DNodes, SceneGroupTypes;
 
 const
-  SceneGroup17Count = 15;
+  SceneGroup17Count = 14;
 
 { Creates every root node of this group. The caller owns the nodes
   (e.g. hand each to TCastleScene.Load(Node, true)) and frees the list. }
@@ -24,7 +24,7 @@ uses rubikOnFire,
   SheenCloth,
   SimpleShader,
   SingleMenuJin,
-  Size2tExample_revision2,
+  {Size2tExample_revision2, }
   sliders,
   SmokeTestProgramOutputCanonical,
   SmokeTestProgramOutput_CommandLine,
@@ -35,7 +35,7 @@ uses rubikOnFire,
 
 function SceneGroup17Entries: TSceneEntryArray;
 begin
-  SetLength(Result, 15);
+  SetLength(Result, 14);
   Result[0] := MakeSceneEntry('rubikOnFire', @CreaterubikOnFire);
   Result[1] := MakeSceneEntry('rubikPly', @CreaterubikPly);
   Result[2] := MakeSceneEntry('rubik', @Createrubik);
@@ -43,14 +43,14 @@ begin
   Result[4] := MakeSceneEntry('SheenCloth', @CreateSheenCloth);
   Result[5] := MakeSceneEntry('SimpleShader', @CreateSimpleShader);
   Result[6] := MakeSceneEntry('SingleMenuJin', @CreateSingleMenuJin, @RegisterSingleMenuJinScripts, @DetachSingleMenuJinScripts);
-  Result[7] := MakeSceneEntry('Size2tExample_revision2', @CreateSize2tExample_revision2);
-  Result[8] := MakeSceneEntry('sliders', @Createsliders, @RegisterslidersScripts, @DetachslidersScripts);
-  Result[9] := MakeSceneEntry('SmokeTestProgramOutputCanonical', @CreateSmokeTestProgramOutputCanonical, @RegisterSmokeTestProgramOutputCanonicalScripts, @DetachSmokeTestProgramOutputCanonicalScripts);
-  Result[10] := MakeSceneEntry('SmokeTestProgramOutput_CommandLine', @CreateSmokeTestProgramOutput_CommandLine, @RegisterSmokeTestProgramOutput_CommandLineScripts, @DetachSmokeTestProgramOutput_CommandLineScripts);
-  Result[11] := MakeSceneEntry('SmokeTestProgramOutput_CommandLineUnzipped', @CreateSmokeTestProgramOutput_CommandLineUnzipped, @RegisterSmokeTestProgramOutput_CommandLineUnzippedScripts, @DetachSmokeTestProgramOutput_CommandLineUnzippedScripts);
-  Result[12] := MakeSceneEntry('SmokeTestProgramOutput_JavaExport', @CreateSmokeTestProgramOutput_JavaExport, @RegisterSmokeTestProgramOutput_JavaExportScripts, @DetachSmokeTestProgramOutput_JavaExportScripts);
-  Result[13] := MakeSceneEntry('SmokeTestProgramOutput_MeshLabImport', @CreateSmokeTestProgramOutput_MeshLabImport);
-  Result[14] := MakeSceneEntry('SmokeTestProgramOutput_ReloadedDOM', @CreateSmokeTestProgramOutput_ReloadedDOM, @RegisterSmokeTestProgramOutput_ReloadedDOMScripts, @DetachSmokeTestProgramOutput_ReloadedDOMScripts);
+  //Result[7] := MakeSceneEntry('Size2tExample_revision2', @CreateSize2tExample_revision2);
+  Result[7] := MakeSceneEntry('sliders', @Createsliders, @RegisterslidersScripts, @DetachslidersScripts);
+  Result[8] := MakeSceneEntry('SmokeTestProgramOutputCanonical', @CreateSmokeTestProgramOutputCanonical, @RegisterSmokeTestProgramOutputCanonicalScripts, @DetachSmokeTestProgramOutputCanonicalScripts);
+  Result[9] := MakeSceneEntry('SmokeTestProgramOutput_CommandLine', @CreateSmokeTestProgramOutput_CommandLine, @RegisterSmokeTestProgramOutput_CommandLineScripts, @DetachSmokeTestProgramOutput_CommandLineScripts);
+  Result[10] := MakeSceneEntry('SmokeTestProgramOutput_CommandLineUnzipped', @CreateSmokeTestProgramOutput_CommandLineUnzipped, @RegisterSmokeTestProgramOutput_CommandLineUnzippedScripts, @DetachSmokeTestProgramOutput_CommandLineUnzippedScripts);
+  Result[11] := MakeSceneEntry('SmokeTestProgramOutput_JavaExport', @CreateSmokeTestProgramOutput_JavaExport, @RegisterSmokeTestProgramOutput_JavaExportScripts, @DetachSmokeTestProgramOutput_JavaExportScripts);
+  Result[12] := MakeSceneEntry('SmokeTestProgramOutput_MeshLabImport', @CreateSmokeTestProgramOutput_MeshLabImport);
+  Result[13] := MakeSceneEntry('SmokeTestProgramOutput_ReloadedDOM', @CreateSmokeTestProgramOutput_ReloadedDOM, @RegisterSmokeTestProgramOutput_ReloadedDOMScripts, @DetachSmokeTestProgramOutput_ReloadedDOMScripts);
 end;
 
 function CreateSceneGroup17: TX3DRootNodeList;
