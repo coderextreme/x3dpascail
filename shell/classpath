@@ -1,5 +1,5 @@
 #!/bin/bash
-export X3D_EXTERN_PROTO_UNITS=("ArtDecoPrototypes", "ArtDeco02")
+export X3D_EXTERN_PROTO_UNITS=ArtDecoPrototypes,flowerprotofreewrl,ArtDeco02,flowerproto
 if uname | grep -q "Linux"; then
   echo "Running on Linux"
   export HOMESFOLDER=/home
