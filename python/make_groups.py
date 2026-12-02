@@ -161,7 +161,7 @@ begin
   end;
 
   RootNode := FEntries[FCurrentIndex].CreateRoot();
-  FCurrentScene := TCastleScene.Create(Application);
+  FCurrentScene := TCastleScene.Create(nil);  // was Application
   FCurrentScene.Load(RootNode, true); // Scene takes ownership of RootNode
   FViewport.Items.Add(FCurrentScene);
   FViewport.Items.MainScene := FCurrentScene;
@@ -316,8 +316,13 @@ end.
 
 DPR = '''{$ifdef MSWINDOWS} {$apptype GUI} {$endif}
 program pascalsai_group%%NN%%_standalone;
-uses CastleWindow, GameInitialize;
+
+uses
+  CastleWindow,
+  GameInitialize;
+
 begin
+  Application.MainWindow.Open;
   Application.Run;
 end.
 '''
@@ -333,6 +338,7 @@ MANIFEST = '''<?xml version="1.0" encoding="utf-8"?>
   <compiler_options>
     <search_paths>
       <path value="../units" />
+      <path value="../../../castle-engine/src/base_rendering/dglopengl" />
       <path value="%%SRC%%" />
     </search_paths>
   </compiler_options>

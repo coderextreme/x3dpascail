@@ -75,7 +75,7 @@ begin
   end;
 
   RootNode := FEntries[FCurrentIndex].CreateRoot();
-  FCurrentScene := TCastleScene.Create(Application);
+  FCurrentScene := TCastleScene.Create(nil);  // was Application
   FCurrentScene.Load(RootNode, true); // Scene takes ownership of RootNode
   FViewport.Items.Add(FCurrentScene);
   FViewport.Items.MainScene := FCurrentScene;
