@@ -26,7 +26,7 @@ uses asmallbox,
   ballx3dom,
   ballx_ite,
   blenderSkeleton,
-  bobblespheres,
+  { bobblespheres, }
   BoxEm2,
   BoxEm,
   browser,
@@ -45,12 +45,12 @@ begin
   Result[6] := MakeSceneEntry('ballx3dom', @Createballx3dom);
   Result[7] := MakeSceneEntry('ballx_ite', @Createballx_ite);
   Result[8] := MakeSceneEntry('blenderSkeleton', @CreateblenderSkeleton);
-  Result[9] := MakeSceneEntry('bobblespheres', @Createbobblespheres, @RegisterbobblespheresScripts, @DetachbobblespheresScripts);
-  Result[10] := MakeSceneEntry('BoxEm2', @CreateBoxEm2);
-  Result[11] := MakeSceneEntry('BoxEm', @CreateBoxEm);
-  Result[12] := MakeSceneEntry('browser', @Createbrowser, @RegisterbrowserScripts, @DetachbrowserScripts);
-  Result[13] := MakeSceneEntry('Bubbles', @CreateBubbles);
-  Result[14] := MakeSceneEntry('bubble', @Createbubble, @RegisterbubbleScripts, @DetachbubbleScripts);
+  // Result[9] := MakeSceneEntry('bobblespheres', @Createbobblespheres, @RegisterbobblespheresScripts, @DetachbobblespheresScripts);
+  Result[9] := MakeSceneEntry('BoxEm2', @CreateBoxEm2);
+  Result[10] := MakeSceneEntry('BoxEm', @CreateBoxEm);
+  Result[11] := MakeSceneEntry('browser', @Createbrowser, @RegisterbrowserScripts, @DetachbrowserScripts);
+  Result[12] := MakeSceneEntry('Bubbles', @CreateBubbles);
+  Result[13] := MakeSceneEntry('bubble', @Createbubble, @RegisterbubbleScripts, @DetachbubbleScripts);
 end;
 
 function CreateSceneGroup02: TX3DRootNodeList;

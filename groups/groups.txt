@@ -1,5 +1,5 @@
 group01 (15 units): abox, AllenBox, AllenDutton, allflowers, app, arc1, arc2, arc3, arc4, ArchHalf, ArchPrototype, arcold, arc, ArtDecoExamples, ArtDecoPrototypes
-group02 (15 units): asmallbox, asphere, asteroids, BackToCoordinate, ballcge, ball, ballx3dom, ballx_ite, blenderSkeleton, bobblespheres, BoxEm2, BoxEm, browser, Bubbles, bubble
+group02 (14 units): asmallbox, asphere, asteroids, BackToCoordinate, ballcge, ball, ballx3dom, ballx_ite, blenderSkeleton, BoxEm2, BoxEm, browser, Bubbles, bubble
 group03 (15 units): bubs2, bubs3, bubs, bub, bumpyfreewrljsonverse, bumpyfreewrlsliders, bumpyfreewrl, bumpyx_itesliders, bumpyx_ite, Bushes, CADPartChildNoTransformation, CaliforniaCampuses, CameraPrototypes, CameraShape, Cane
 group04 (15 units): CanonicalFacialAnimationComparisonScripts, CatByMuru, cgeflowers, cgeparticleflowers, CleanedMultiFacialAnimationMenu, CleanedWink, CleanedYouClocks, CleatClamp_MeshLabLauncherTidy, CleatClamp_MeshLab, CleatClamp, Connectors, CoordinateAxes, DesignPatternsApparelMedicalSkinLayers, DonHumanoidNoSegSite, DonHumanoid
 group05 (15 units): ExtrusionHeart, FacialAnimationComparisonScripts, Filters, flipp, flower3, flowerprotofreewrl, flowerproto, flowers2, flowers4, flowers7, flowers, flower, forcenode, force_tidy, force

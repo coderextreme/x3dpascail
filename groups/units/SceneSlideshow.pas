@@ -58,6 +58,7 @@ procedure TSceneSlideshow.ShowIndex(const Index: Integer);
 var
   Count: Integer;
   RootNode: TX3DRootNode;
+  OldName: String;
 begin
   Count := Length(FEntries);
   if Count = 0 then Exit;
@@ -67,6 +68,11 @@ begin
 
   if FCurrentScene <> nil then
   begin
+    if (FCurrentIndex >= 0) and (FCurrentIndex <= High(FEntries)) then
+      OldName := FEntries[FCurrentIndex].Name
+    else
+      OldName := '?';
+    Writeln(StdErr, 'Unloading: ', OldName);
     { Unhook script notifications BEFORE the scene (and its Script nodes) die. }
     if Assigned(FCurrentDetach) then FCurrentDetach();
     FCurrentDetach := nil;

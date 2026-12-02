@@ -1,5 +1,5 @@
 #!/bin/bash
-# Window defines this, use ${USERNAME:....} something instead
+export X3D_EXTERN_PROTO_UNITS=("ArtDecoPrototypes", "ArtDeco02")
 if uname | grep -q "Linux"; then
   echo "Running on Linux"
   export HOMESFOLDER=/home
