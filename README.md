@@ -1,6 +1,6 @@
 Installation:
 
-Install X3DJSAIL.4.0.full.jar in project folder
+Install X3DJSAIL.4.0.full.jar in project folder.
 Modify shell/classpath to suit, especially extern profile file namebases.  See example.
 
 Put your .x3dj and .x3d files in data/
