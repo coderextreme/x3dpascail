@@ -6,7 +6,7 @@ Modify shell/classpath to suit, especially extern profile file namebases.  See e
 Put your .x3dj and .x3d files in data/
 
 Major scripts:
-
+```
 shell/makegroups.sh -- rebuild groups (run infrequently as you add files)
 shell/several.sh -- translate any number of .x3d files
 shell/translate.sh -- translate on .x3dj file
@@ -21,9 +21,9 @@ groups/runone.sh -- run one slide show, argument is a group number is NN, like 0
 groups/all.sh -- clean, build and run, argument is a group number is NN, like 06
 groups/clean.sh -- clean, argument is a group number is NN, like 06
 groups/debug.sh -- build and run, argument is a group number is NN, like 06
-
+```
 # configuration.  Set:
-
+```
 X3D_EXTERN_PROTO_UNITS=ArtDecoPrototypes
-
-to your External PROTOs
+```
+to your External PROTOs.  This is currently done in shell/classpath
