@@ -75,7 +75,10 @@ var mapToMethod2 = {
 		"MetadataSet" : "addChildren"
 	},
 	"field" : {
-		"HAnimJoint" : "addChild"
+		"HAnimJoint" : "addChildren"
+	},
+	"fieldValue" : {
+		"Shape" : "addChildren"
 	}
 };
 export default mapToMethod2;

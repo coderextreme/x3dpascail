@@ -314,6 +314,9 @@ CreateElement : function(xmlDoc, key, x3djsonNS, containerField) {
 		    containerField !== 'coord') {
 
 			X3DJSONLD.elementSetAttribute(child, 'containerField', containerField);
+		} else if (containerField === "parts") { // TODO I don't know why I need this
+			// console.error("containerField", containerField);
+			X3DJSONLD.elementSetAttribute(child, 'containerField', containerField);
 		}
 	}
 	return child;
@@ -526,12 +529,10 @@ ConvertToX3DOM : function(xmlDoc, object, parentkey, element, path, containerFie
 					let firstNode = object[key][0];
 					if (key === "-value") {
 						firstNode = object[key];
-						// console.log(firstNode);
 						for (var skv in firstNode) {
 							for (var prop in firstNode[skv]) {
 								this.jsonSetContainerField(firstNode[skv][prop], key.substring(1))
 
-								// console.log(firstNode[skv]);
 							}
 						}
 						X3DJSONLD.ConvertObject(xmlDoc, key, object, element, path, key.substring(1));
@@ -667,8 +668,8 @@ fixXML : function(xmlstr) {
 
 
 	// Fix CDATA sections
-	xmlstr = xmlstr.replace(/&lt;!\[CDATA\[/g, "\n<![CDATA[");
-	xmlstr = xmlstr.replace(/\]\]&gt;/g, "]]>\n");
+	xmlstr = xmlstr.replace(/&lt;!\[CDATA\[[ \n\r]*/g, "\n<![CDATA[");
+	xmlstr = xmlstr.replace(/[ \n\r]*\]\]&gt;/g, "]]>");
 	xmlstr = xmlstr.replace(/[\u0080-\uFFFF]/g, 
 		function (v) {return '&#'+v.charCodeAt()+';';}
 	);
