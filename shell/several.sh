@@ -9,7 +9,7 @@ IFS=$'\n\t'
 . ./classpath
 
 pushd ../java
-javac -cp ${CLASSPATH} -proc:full net/coderextreme/RunSaxon.java net/coderextreme/X3DRoots.java
+javac -cp ${CLASSPATH} -proc:full net/coderextreme/RunSaxon.java
 popd
 
 STYLESHEETDIR=../lib/stylesheets
